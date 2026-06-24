@@ -102,7 +102,9 @@ onMounted(() => {
         >
           VOCÊ ESTÁ
         </h2>
-        <h1 class="relative text-6xl font-extrabold uppercase flex items-center">
+        <h1
+          class="relative text-6xl font-extrabold uppercase flex items-center"
+        >
           <span>{{ title }}</span>
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -163,7 +165,10 @@ onMounted(() => {
         >
           {{ button || "Desistir" }}
         </div>
-        <p v-if="seconds > 0" class="mt-4 text-white/50 text-6xl font-extrabold">
+        <p
+          v-if="seconds > 0"
+          class="mt-4 text-white/50 text-6xl font-extrabold"
+        >
           {{ time }}
         </p>
       </div>

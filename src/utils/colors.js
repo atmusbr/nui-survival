@@ -85,7 +85,8 @@ export default {
   /** Clareia (factor% em direção ao branco). */
   lighten(r, g, b, percent) {
     const o = percent / 100;
-    const clamp = (v) => Math.max(0, Math.min(255, Math.floor(v + (255 - v) * o)));
+    const clamp = (v) =>
+      Math.max(0, Math.min(255, Math.floor(v + (255 - v) * o)));
     return { r: clamp(r), g: clamp(g), b: clamp(b) };
   },
 };
